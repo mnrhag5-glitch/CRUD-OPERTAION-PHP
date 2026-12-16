@@ -1,0 +1,33 @@
+/*15+4+4+4+8 = 35*/
+
+img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+.first{
+     color: green;
+      background-color: rgb(131, 202, 131);
+      border-radius: 20px;
+       text-align: center;
+}
+.second{
+ color: red; 
+ background-color: rgb(209, 147, 157);
+ border-radius: 20px;
+     text-align: center; 
+}
+.third{
+    color: blue;
+     background-color: rgb(150, 199, 220);
+    border-radius: 20px;
+     text-align: center;
+}
+.bg1{
+    background-color: rgb(244, 240, 240)
+     ;margin: 40px;
+}
+.bg2{
+  background-color: rgb(226, 217, 217)
+  ;margin: 40px;
+}
